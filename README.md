@@ -26,7 +26,7 @@ Currently working at [**Mirai**](https://mirai.com)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white)
-![Zed](https://img.shields.io/badge/Zed-white?logo=zedindustries&logoColor=white)
+![Zed](https://img.shields.io/badge/Zed-black?logo=zedindustries&logoColor=white)
 
 ## Contact
 
