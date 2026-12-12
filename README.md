@@ -13,8 +13,8 @@ Full-stack developer at [**Mirai**](https://mirai.com), building marketing autom
 | [wren](https://github.com/Nxssie/wren) | Native music player for desktop and Android: streams YouTube Music, YouTube and SoundCloud ad-free, with synced lyrics | Kotlin, Compose |
 | [back2back](https://github.com/Nxssie/back2back) | Listen to music in sync with friends: shared rooms, vote-ordered queue and a Discord bot that plays it in voice chat | TypeScript |
 | [acp-ssh-kmp](https://github.com/Nxssie/acp-ssh-kmp) | SSH client for Android and desktop built for persistent tmux sessions and TUI apps, with its own VT100/xterm emulator | Kotlin Multiplatform |
+| [arch-rice-dotfiles-kde](https://github.com/Nxssie/arch-rice-dotfiles-kde) | My desktop: a KDE Plasma (Wayland) port of [GodGMN](https://github.com/GodGMN/arch-rice-dotfiles)'s Hyprland rice, with a Quickshell shell and live theme switching. [See it](https://rice.nxssie.dev) | QML, Quickshell, KWin |
 | [shrinkattr](https://github.com/Nxssie/shrinkattr) | Marketing attribution for low-conversion domains: heuristic prior and Markov-chain evidence blended with empirical-Bayes shrinkage | Python |
-| [ficswitch](https://github.com/Nxssie/ficswitch) | CLI to switch Satisfactory between stable and experimental without re-downloads, with save backups and synced mods | Rust |
 | [harnxss](https://github.com/Nxssie/harnxss) | Self-owned AI hub: one AGENTS.md plus skills, commands and per-tool configs, symlinked into every coding agent | TypeScript |
 
 ## Stack
