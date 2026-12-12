@@ -1,34 +1,46 @@
 # Carlos Sánchez
 
-Currently working at [**Mirai**](https://mirai.com)
+Full-stack developer at [**Mirai**](https://mirai.com), building marketing automation and integrations with advertising platforms. Outside work I build native apps, CLIs and developer tooling, and self-host most of what I run.
 
-## Technologies
-
-### OS
-![Linux](https://img.shields.io/badge/Linux-1793D1?style=flat-square&logo=linux&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
-
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-### Backend
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
-
-### Database
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white)
-![Zed](https://img.shields.io/badge/Zed-black?logo=zedindustries&logoColor=white)
-
-## Contact
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/carlos-sanchez-06)
+[![CV](https://img.shields.io/badge/CV-cv.nxssie.dev-111111?style=flat-square)](https://cv.nxssie.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square)](https://www.linkedin.com/in/carlos-sanchez-06/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:dev@nxssie.com)
+
+## Projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [wren](https://github.com/Nxssie/wren) | Native music player for desktop and Android: streams YouTube Music, YouTube and SoundCloud ad-free, with synced lyrics | Kotlin, Compose |
+| [back2back](https://github.com/Nxssie/back2back) | Listen to music in sync with friends: shared rooms, vote-ordered queue and a Discord bot that plays it in voice chat | TypeScript |
+| [acp-ssh-kmp](https://github.com/Nxssie/acp-ssh-kmp) | SSH client for Android and desktop built for persistent tmux sessions and TUI apps, with its own VT100/xterm emulator | Kotlin Multiplatform |
+| [shrinkattr](https://github.com/Nxssie/shrinkattr) | Marketing attribution for low-conversion domains: heuristic prior and Markov-chain evidence blended with empirical-Bayes shrinkage | Python |
+| [ficswitch](https://github.com/Nxssie/ficswitch) | CLI to switch Satisfactory between stable and experimental without re-downloads, with save backups and synced mods | Rust |
+| [harnxss](https://github.com/Nxssie/harnxss) | Self-owned AI hub: one AGENTS.md plus skills, commands and per-tool configs, symlinked into every coding agent | TypeScript |
+
+## Stack
+
+**Languages**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+
+**Backend and data**
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Frontend**
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+
+**Infrastructure**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
+![Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
